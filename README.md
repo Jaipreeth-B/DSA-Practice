@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0007-reverse-integer) |
+| [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 ## Recursion
 |  |
 | ------- |
@@ -35,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0011-container-with-most-water) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
