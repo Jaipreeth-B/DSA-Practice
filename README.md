@@ -107,4 +107,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0037-sudoku-solver) |
+## Depth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
