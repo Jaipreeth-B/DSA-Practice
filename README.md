@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
 | ------- |
@@ -156,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
