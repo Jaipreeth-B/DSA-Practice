@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0037-sudoku-solver) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -64,12 +65,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0037-sudoku-solver) |
+| [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
@@ -161,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2256-minimum-average-difference) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
