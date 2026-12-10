@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
         // Values are up to 1e6 -> uses ~4 MB of memory
-        vector<int> pos(1000001, -1);
+        static int pos[1000001];
         
         for (int i = 0; i < nums.size(); ++i) {
             pos[nums[i]] = i;
@@ -14,7 +14,7 @@ public:
             
             nums[idx] = newVal;
             pos[newVal] = idx;
-            pos[oldVal] = -1;
+            //pos[oldVal] = -1;
         }
         
         return nums;
