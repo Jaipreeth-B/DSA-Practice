@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0037-sudoku-solver) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2097-valid-arrangement-of-pairs) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0020-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
