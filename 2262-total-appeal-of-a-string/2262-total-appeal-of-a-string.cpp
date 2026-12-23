@@ -13,4 +13,7 @@ public:
         }
         return total;
     }
+    //Complexity
+    //Time : O(n)
+    //Space : O(d) d = no. of distinct elements i... max... O(26) ... so constant.
 };
