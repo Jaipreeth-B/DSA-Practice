@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0037-sudoku-solver) |
+| [2262-total-appeal-of-a-string](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Prefix Sum
