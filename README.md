@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0013-roman-to-integer) |
 | [0319-bulb-switcher](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/Jaipreeth-B/DSA-Practice/tree/master/3894-traffic-signal-color) |
 ## Eulerian Circuit
 |  |
 | ------- |
